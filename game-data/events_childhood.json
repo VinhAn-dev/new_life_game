@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Những bước đi đầu tiên",
+    "description": "Bạn bắt đầu tập đi trong phòng khách trước sự cổ vũ của bố mẹ.",
+    "minAge": 1,
+    "maxAge": 3,
+    "category": "CHILDHOOD",
+    "requiredStat": null,
+    "choices": [
+      {
+        "choiceText": "Mạnh dạn bước tới",
+        "moneyDelta": 0,
+        "healthDelta": 3,
+        "intelligenceDelta": 2,
+        "looksDelta": 0,
+        "happinessDelta": 5,
+        "resultLog": "Bạn bước đi vững vàng và nhận được tràng pháo tay từ cả nhà."
+      },
+      {
+        "choiceText": "Ngồi xuống chơi đồ chơi",
+        "moneyDelta": 0,
+        "healthDelta": 0,
+        "intelligenceDelta": 3,
+        "looksDelta": 0,
+        "happinessDelta": 3,
+        "resultLog": "Bạn thích thú xếp các khối gỗ nhiều màu sắc."
+      }
+    ]
+  }
+]

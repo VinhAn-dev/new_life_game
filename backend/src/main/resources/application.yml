@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: newlife-api
+  config:
+    import: classpath:game-balance.yml
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/newlife_db}
+    username: ${SPRING_DATASOURCE_USERNAME:newlife_user}
+    password: ${SPRING_DATASOURCE_PASSWORD:newlife_password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    com.newlife.api: DEBUG

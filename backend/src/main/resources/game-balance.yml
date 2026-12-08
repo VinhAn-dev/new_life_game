@@ -1,0 +1,10 @@
+newlife:
+  balance:
+    max-age: 90
+    annual-inflation-rate: 0.03
+    aging-health-decay-start-age: 60
+    aging-health-decay-per-year: 3
+    events-per-year-min: 1
+    events-per-year-max: 3
+    low-happiness-threshold: 20
+    low-happiness-health-penalty: 2

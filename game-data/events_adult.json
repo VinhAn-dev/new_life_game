@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Bước ngoặt tuổi 18",
+    "description": "Bạn đứng trước quyết định chọn con đường học đại học hay đi làm sớm.",
+    "minAge": 18,
+    "maxAge": 20,
+    "category": "CAREER",
+    "requiredStat": null,
+    "choices": [
+      {
+        "choiceText": "Thi vào đại học",
+        "moneyDelta": -5000,
+        "healthDelta": -2,
+        "intelligenceDelta": 8,
+        "looksDelta": 0,
+        "happinessDelta": 4,
+        "resultLog": "Bạn trúng tuyển đại học và bắt đầu quãng đời sinh viên đầy thử thách."
+      },
+      {
+        "choiceText": "Đi làm kiếm thu nhập ngay",
+        "moneyDelta": 8000,
+        "healthDelta": -3,
+        "intelligenceDelta": 2,
+        "looksDelta": 0,
+        "happinessDelta": 2,
+        "resultLog": "Bạn sớm tự lập tài chính và tích lũy kinh nghiệm thực tế."
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "software_engineer",
+    "title": "Kỹ sư Phần mềm",
+    "minIntelligence": 70,
+    "minEducation": "BACHELOR",
+    "baseSalary": 24000,
+    "category": "TECH"
+  },
+  {
+    "id": "barista",
+    "title": "Nhân viên pha chế",
+    "minIntelligence": 20,
+    "minEducation": "NONE",
+    "baseSalary": 7200,
+    "category": "SERVICE"
+  }
+]

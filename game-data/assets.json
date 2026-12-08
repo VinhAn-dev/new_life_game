@@ -1,0 +1,16 @@
+[
+  {
+    "id": "used_motorbike",
+    "name": "Xe máy cũ",
+    "type": "VEHICLE",
+    "price": 1200,
+    "maintenancePerYear": 100
+  },
+  {
+    "id": "studio_apartment",
+    "name": "Căn hộ Studio",
+    "type": "REAL_ESTATE",
+    "price": 85000,
+    "maintenancePerYear": 1200
+  }
+]
